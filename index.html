@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eternal Vows – Wedding Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Login / Register / Admin screen (filled by script.js) -->
+  <section id="auth" hidden>
+    <div class="hero">
+      <h1>💍 Eternal Vows</h1>
+      <p>Guests, events, venues, vendors, budget and tasks – all in one place.</p>
+    </div>
+    <div class="auth-box card" id="authBox"></div>
+  </section>
+
+  <!-- Main app -->
+  <div id="app" hidden>
+    <aside id="side">
+      <h2>💍 Eternal Vows</h2>
+      <nav id="nav"></nav>
+      <button class="btn light wide" id="logout">Logout</button>
+    </aside>
+    <div class="content">
+      <header>
+        <button id="menu" aria-label="Menu">☰</button>
+        <h1 id="title"></h1>
+        <span id="who"></span>
+      </header>
+      <main id="main"></main>
+    </div>
+  </div>
+
+  <div id="modal" hidden></div>
+  <div id="toasts"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
